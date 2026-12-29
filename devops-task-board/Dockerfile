@@ -1,0 +1,18 @@
+FROM python:3.13-slim
+
+ENV PYTHONUNBUFFERED=1 \
+    PYTHONDONTWRITEBYTECODE=1
+
+WORKDIR /app
+
+RUN groupadd --system appgroup && \
+    useradd --system --gid appgroup appuser
+
+COPY --chown=appuser:appgroup app.py index.html ./
+COPY --chown=appuser:appgroup static/ ./static/
+
+USER appuser
+
+EXPOSE 8080
+
+CMD ["python", "app.py"]
