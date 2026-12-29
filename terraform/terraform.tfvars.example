@@ -1,0 +1,10 @@
+aws_region         = "ap-south-1"
+project_name       = "task-board"
+environment        = "dev"
+vpc_cidr           = "10.0.0.0/16"
+kubernetes_version = "1.36"
+
+eks_public_access_cidrs = ["YOUR_PUBLIC_IP/32"]
+
+db_username = "taskadmin"
+db_password = "REPLACE_WITH_SECURE_PASSWORD"
