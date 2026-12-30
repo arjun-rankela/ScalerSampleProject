@@ -1,0 +1,57 @@
+# Terraform
+.terraform/
+*.tfstate*
+*.tfvars
+*.tfvars.json
+*.tfplan
+.terraform.tfstate.lock.info
+.terraformrc
+terraform.rc
+crash.log
+crash.*.log
+
+# Keep Terraform example variables and dependency lock files
+!*.tfvars.example
+!*.tfvars.json.example
+!.terraform.lock.hcl
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+.aws/
+.kube/
+*.pem
+*.key
+*.p12
+
+# Kubernetes manifests containing real secrets
+secret.yaml
+secrets.yaml
+db-secret.yaml
+task-board-db-secret.yaml
+
+# Keep placeholder Secret manifests
+!secret.example.yaml
+
+# IDE and workspace files
+.vscode/
+.idea/
+.sf/
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
